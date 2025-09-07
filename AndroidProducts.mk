@@ -5,4 +5,4 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_nx606j.mk
+    $(LOCAL_DIR)/lmodroid_nx606j.mk
